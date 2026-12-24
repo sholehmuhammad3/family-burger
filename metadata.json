@@ -1,0 +1,6 @@
+{
+  "name": "Burger Master: Stack Runner",
+  "description": "Geser kiri dan kanan untuk menumpuk burger setinggi mungkin, melewati gerbang pengali, menghindari rintangan dan kotoran, lalu sajikan ke pelanggan favoritmu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
